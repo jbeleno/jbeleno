@@ -17,7 +17,7 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/scores-symmetry.svg" width="410" alt="Symmetry: live App Store chart positions, user search made 16 times faster and a ranking API with an 85 ms p95" />
-  <img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/scores-skillion.svg" width="410" alt="Skillion: countries and languages, a self-hosted backend and 30 sync bugs closed with a regression test each" />
+  <img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/scores-skillion.svg" width="410" alt="Skillion: active users, countries, a self-hosted backend and 30 sync bugs closed with a regression test each" />
 </p>
 
 <p align="center"><img src="assets/title-levels.svg" alt="Select level" /></p>

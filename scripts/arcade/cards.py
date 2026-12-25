@@ -78,7 +78,7 @@ def scoreboard(path, color, rows, delay=0.0):
     for i, ((value, label), place) in enumerate(zip(rows, ["1ST", "2ND", "3RD", "4TH", "5TH"], strict=False)):
         y = 42 + i * step
         body += [words(place, 2, DIM, 20, y), words(value, 2, color, 72, y),
-                 text(134, y + 11.5, label, 12, FG)]
+                 text(142, y + 11.5, label, 12, FG)]
     label = "High scores: " + "; ".join(f"{v} {n}" for v, n in rows)
     return svg(W, h, label, "".join(body), COMET_CSS + f"@keyframes row{{{stops}}}")
 

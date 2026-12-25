@@ -26,8 +26,6 @@ class App:
     ratings: int
     stars: float
     countries: int
-    languages: int
-    genre: str
     free: list      # [(rank, country)], best first
     grossing: list
 
@@ -76,8 +74,7 @@ def fetch(app_id, package, charts=True):
                           for kind in ("topfreeapplications", "topgrossingapplications")]
     ratings = play_ratings + sum(size.values())
     stars = play_ratings * play_stars + sum(size[c] * a["averageUserRating"] for c, a in apps.items())
-    return App(downloads, ratings, stars / ratings, len(apps), len(us["languageCodesISO2A"]), us["primaryGenreName"],
-               free, grossing)
+    return App(downloads, ratings, stars / ratings, len(apps), free, grossing)
 
 
 def short(n):
