@@ -1,74 +1,70 @@
-<h1 align="center">Hi, I'm Jesús 👋</h1>
-
 <p align="center">
-  <b>Software Engineer · Backend, Mobile & Applied AI</b><br/>
-  I build production systems that real users pay for — from Colombia 🇨🇴, working remotely.
+  <img src="assets/hero.svg" width="860" alt="Jesús Beleño — backend, mobile and applied AI. A pixel ship shoots down ten production bugs." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jesus-beleno/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Open_to-Remote_·_Contracts_·_Freelance-2ea44f?style=flat-square" />
+  I build production systems that real users pay for — from Neiva, Colombia 🇨🇴, working remotely.
 </p>
+
+<p align="center"><img src="assets/title-missions.svg" alt="Active missions" /></p>
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Terminal animation: fixing bugs in prod, space-invaders style" />
+  <a href="https://symmetry.club"><img src="assets/card-symmetry.svg" width="410" alt="Symmetry — Product Engineer on a fitness app with 1M+ downloads and 4.8★ from 200k+ reviews. Django, Flutter, RevenueCat, PostHog." /></a>
+  <a href="https://skillion.app"><img src="assets/card-skillion.svg" width="410" alt="Skillion — Founding Engineer. Gamified, offline-first habit app with recurring revenue. Flutter, Drift, Riverpod, Supabase." /></a>
 </p>
 
----
+<p align="center"><img src="assets/title-levels.svg" alt="Select level" /></p>
 
-### 🚀 Now
+<p align="center">
+  <a href="https://github.com/jbeleno/parqueadero-backend"><img src="assets/card-parqueadero.svg" width="410" alt="Parking — multi-tenant parking platform: ~160 endpoints, 139 tests, live availability, plate OCR, e-invoicing. Java 21, Spring Boot 3, PostGIS." /></a>
+  <a href="https://github.com/jbeleno/residence-back"><img src="assets/card-residence.svg" width="410" alt="Residence — SaaS for residential condos: 14+ modules, 189 tests and a RAG chatbot. FastAPI, SQLAlchemy 2 async, pgvector, Gemini." /></a>
+  <a href="https://github.com/jbeleno/Back_rosaline"><img src="assets/card-rosaline.svg" width="410" alt="Rosaline — e-commerce for a real bakery: catalog, cart, checkout, admin panel, audit log. FastAPI, Alembic, React 19, nginx." /></a>
+  <a href="https://github.com/jbeleno/commit-type-classifier"><img src="assets/card-commits.svg" width="410" alt="Commit AI — classifies and writes commit messages from diffs; a local LLM with RAG reaches 74% against a 71% baseline. PyTorch, CodeBERT, Ollama." /></a>
+  <a href="https://github.com/jbeleno/c1-lettuce-classifier"><img src="assets/card-lettuce.svg" width="410" alt="Lettuce AI — growth-stage classifier for hydroponic lettuce, 93.9% accuracy across 5 compared models. PyTorch, TensorFlow, FastAPI, React." /></a>
+  <a href="https://github.com/jbeleno/local-rag-chatbot"><img src="assets/card-rag.svg" width="410" alt="Local RAG — a chatbot over your documents that runs entirely on your machine. FastAPI, LangChain, Ollama, ChromaDB." /></a>
+</p>
 
-- **Symmetry** — Product Engineer on a fitness app with **1M+ downloads** and **4.8★ from 200k+ reviews**. Django backend, Flutter app, monetization (RevenueCat · Superwall · App Store Connect) and product analytics (Mixpanel · PostHog).
-- **Skillion Studios** — Co-founder & Mobile Engineer. Gamified habit app with **recurring monthly revenue**. Offline-first Flutter: Drift (SQLite), Riverpod, Clean Architecture.
+<p align="center"><img src="assets/title-demos.svg" alt="Playable demos" /></p>
 
-### 🏗️ Backend systems
+<p align="center">
+  <a href="https://jbeleno.github.io/arbol-arterial/"><img src="assets/demo-arterial.svg" width="200" alt="Arterial — interactive head and neck anatomy atlas" /></a>
+  <a href="https://nexus-premium-nightclub.vercel.app"><img src="assets/demo-nexus.svg" width="200" alt="Nexus — nightclub site with Three.js shaders" /></a>
+  <a href="https://modern-restaurant-xi.vercel.app/"><img src="assets/demo-burdo.svg" width="200" alt="Burdo — restaurant site with GSAP" /></a>
+  <a href="https://socios-cafe.vercel.app"><img src="assets/demo-socios.svg" width="200" alt="Socios — coffee shop site built with Astro" /></a>
+</p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**parqueadero-backend**](https://github.com/jbeleno/parqueadero-backend) | Multi-tenant parking platform: **~160 endpoints**, real-time availability, license-plate OCR, DIAN e-invoicing, geo search. **139 tests**, deployed via Docker + GHCR | Java 21 · Spring Boot 3 · PostgreSQL + PostGIS · WebSocket/STOMP · YOLO11 + PaddleOCR |
-| [**residence-back**](https://github.com/jbeleno/residence-back) | Async SaaS for residential condos: 14+ modules (billing, visitors, PQRS, bookings) and a **RAG chatbot** over the domain. **189 tests** | FastAPI · SQLAlchemy 2 async · PostgreSQL + pgvector · Gemini |
-| [**Back_rosaline**](https://github.com/jbeleno/Back_rosaline) + [**front**](https://github.com/jbeleno/front_rosaline) | E-commerce for a real bakery: catalog, cart, checkout, admin panel, audit log. Deployed on Ubuntu with nginx + gunicorn + systemd | FastAPI · Alembic · JWT · React 19 · Zustand · Playwright |
+<p align="center"><img src="assets/title-stack.svg" alt="Inventory" /></p>
 
-### 🤖 AI / ML
+<p align="center">
+  <img src="assets/stack-backend.svg" width="410" alt="Backend: Python, Django, FastAPI, Java, Spring, Celery" />
+  <img src="assets/stack-mobile.svg" width="410" alt="Mobile: Flutter, Dart, Firebase, RevenueCat, App Store, Google Play" />
+  <img src="assets/stack-data.svg" width="410" alt="Data: PostgreSQL, SQLite, Supabase, Redis, PostHog, Mixpanel" />
+  <img src="assets/stack-ai.svg" width="410" alt="AI and ML: PyTorch, TensorFlow, scikit-learn, OpenCV, Hugging Face, LangChain" />
+  <img src="assets/stack-cloud.svg" width="410" alt="Cloud: Docker, Kubernetes, Google Cloud, nginx, Linux, GitHub Actions" />
+  <img src="assets/stack-front.svg" width="410" alt="Frontend: React, TypeScript, Tailwind, Astro, Three.js, Vercel" />
+</p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**commit-type-classifier**](https://github.com/jbeleno/commit-type-classifier) | Classifies and **writes** commit messages from diffs. 5 classifiers (up to CodeBERT) vs 5 local LLMs × 4 prompting strategies, plus an **agent with 6 tools**. LLM + RAG beats the baseline (**74% vs 71%**) | PyTorch · Transformers · Ollama · Streamlit |
-| [**c1-lettuce-classifier**](https://github.com/jbeleno/c1-lettuce-classifier) | Growth-stage classifier for hydroponic lettuce. 5 backbones compared (MobileNet → Swin); best hits **93.9% accuracy**, served through an API + dashboard | PyTorch · TensorFlow · FastAPI · React + TS |
-| [**local-rag-chatbot**](https://github.com/jbeleno/local-rag-chatbot) | 100% local RAG: cross-encoder reranking, query expansion, hybrid web search, persistent memory. No tokens leave the machine | FastAPI · LangChain · Ollama · ChromaDB |
+<p align="center"><img src="assets/title-city.svg" alt="Commit City" /></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/city.svg" width="860" alt="A pixel skyline with one building per week of my last year of contributions, redrawn every day" />
+</p>
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>Bonus levels</b></summary>
 <br/>
 
-- 📈 [**streaming-churn-prediction-model**](https://github.com/jbeleno/streaming-churn-prediction-model) — Kaggle churn model on 125k users, **0.93 AUC-ROC**.
-- 🚜 [**Modelo-de-Maquinaria**](https://github.com/jbeleno/Modelo-de-Maquinaria) — Fuel-consumption regression for farm machinery, **R² 0.90** on 32k samples, with my own [dataset on Kaggle](https://www.kaggle.com/datasets/jessbeleo/datos-maquinaria-consumo).
-- 🫀 [**arbol-arterial**](https://github.com/jbeleno/arbol-arterial) — Interactive head & neck anatomy atlas: 148 arteries, 119 veins, 109 nerve branches, cross-linked by foramen. [Live](https://jbeleno.github.io/arbol-arterial/).
-- 🌐 Client websites — [Nexus nightclub](https://nexus-premium-nightclub.vercel.app) (Three.js shaders), [Burdo restaurant](https://modern-restaurant-xi.vercel.app/) (GSAP, 37 tests), [Socios Café](https://socios-cafe.vercel.app) (Astro).
-- 🎭 [**mood-detector**](https://github.com/jbeleno/mood-detector) · 🚗 [**vehicle-telemetry-simulator**](https://github.com/jbeleno/vehicle-telemetry-simulator) · 📚 [**biblioteca-rest-api**](https://github.com/jbeleno/biblioteca-rest-api)
+- [**streaming-churn-prediction-model**](https://github.com/jbeleno/streaming-churn-prediction-model) — Kaggle churn model on 125k users, **0.93 AUC-ROC**.
+- [**Modelo-de-Maquinaria**](https://github.com/jbeleno/Modelo-de-Maquinaria) — fuel-consumption regression for farm machinery, **R² 0.90** on 32k samples, with my own [dataset on Kaggle](https://www.kaggle.com/datasets/jessbeleo/datos-maquinaria-consumo).
+- [**arbol-arterial**](https://github.com/jbeleno/arbol-arterial) — source of the anatomy atlas: 148 arteries, 119 veins, 109 nerve branches, cross-linked by foramen.
+- [**front_rosaline**](https://github.com/jbeleno/front_rosaline) — the bakery's storefront and admin panel, with Playwright E2E.
+- [**mood-detector**](https://github.com/jbeleno/mood-detector) · [**vehicle-telemetry-simulator**](https://github.com/jbeleno/vehicle-telemetry-simulator) · [**biblioteca-rest-api**](https://github.com/jbeleno/biblioteca-rest-api)
+- Every image here is drawn by [plain Python](scripts/build.py), with no dependencies.
 
 </details>
 
-### 💻 Tech stack
-
-| | |
-|---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=python,fastapi,django,java,spring" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart,firebase" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase" /> &nbsp; PostGIS · pgvector · ChromaDB |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" /> &nbsp; Transformers · LangChain · Ollama · XGBoost |
-| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=docker,aws,gcp,nginx,linux,vercel" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,ts,tailwind,astro,threejs" /> |
-
-
----
-
 <p align="center">
-  📩 Open to <b>remote roles, contracts and freelance</b> — backend, mobile, or applied AI.<br/>
-  Reach me on <a href="https://www.linkedin.com/in/jesus-beleno/">LinkedIn</a>.
+  <a href="https://www.linkedin.com/in/jesus-beleno/"><img src="assets/continue.svg" width="410" alt="Continue? Insert coin: talk to me on LinkedIn" /></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jbeleno/jbeleno/output/github-snake-dark.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/github-snake.svg" />
-</picture>
+<p align="center">Open to <b>interesting conversations</b> — backend, mobile, or applied AI.</p>
