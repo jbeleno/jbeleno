@@ -9,8 +9,15 @@
 <p align="center"><img src="assets/title-missions.svg" alt="Active missions" /></p>
 
 <p align="center">
-  <a href="https://symmetry.club"><img src="assets/card-symmetry.svg" width="410" alt="Symmetry — Product Engineer on a fitness app with 1M+ downloads and 4.8★ from 200k+ reviews. Django, Flutter, RevenueCat, PostHog." /></a>
-  <a href="https://skillion.app"><img src="assets/card-skillion.svg" width="410" alt="Skillion — Founding Engineer. Gamified, offline-first habit app with recurring revenue. Flutter, Drift, Riverpod, Supabase." /></a>
+  <a href="https://symmetry.club"><img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/card-symmetry.svg" width="410" alt="Symmetry — Product Engineer on a fitness app with millions of downloads. Django, Flutter, RevenueCat, PostHog." /></a>
+  <a href="https://skillion.app"><img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/card-skillion.svg" width="410" alt="Skillion — Founding Engineer. Gamified, offline-first habit app with paying subscribers. Flutter, Drift, Riverpod, Supabase." /></a>
+</p>
+
+<p align="center"><img src="assets/title-scores.svg" alt="High scores" /></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/scores-symmetry.svg" width="410" alt="Symmetry: live App Store chart positions, user search made 16 times faster and a ranking API with an 85 ms p95" />
+  <img src="https://raw.githubusercontent.com/jbeleno/jbeleno/output/scores-skillion.svg" width="410" alt="Skillion: countries and languages, a self-hosted backend and 30 sync bugs closed with a regression test each" />
 </p>
 
 <p align="center"><img src="assets/title-levels.svg" alt="Select level" /></p>
@@ -27,7 +34,6 @@
 <p align="center"><img src="assets/title-demos.svg" alt="Playable demos" /></p>
 
 <p align="center">
-  <a href="https://jbeleno.github.io/arbol-arterial/"><img src="assets/demo-arterial.svg" width="200" alt="Arterial — interactive head and neck anatomy atlas" /></a>
   <a href="https://nexus-premium-nightclub.vercel.app"><img src="assets/demo-nexus.svg" width="200" alt="Nexus — nightclub site with Three.js shaders" /></a>
   <a href="https://modern-restaurant-xi.vercel.app/"><img src="assets/demo-burdo.svg" width="200" alt="Burdo — restaurant site with GSAP" /></a>
   <a href="https://socios-cafe.vercel.app"><img src="assets/demo-socios.svg" width="200" alt="Socios — coffee shop site built with Astro" /></a>
@@ -56,7 +62,6 @@
 
 - [**streaming-churn-prediction-model**](https://github.com/jbeleno/streaming-churn-prediction-model) — Kaggle churn model on 125k users, **0.93 AUC-ROC**.
 - [**Modelo-de-Maquinaria**](https://github.com/jbeleno/Modelo-de-Maquinaria) — fuel-consumption regression for farm machinery, **R² 0.90** on 32k samples, with my own [dataset on Kaggle](https://www.kaggle.com/datasets/jessbeleo/datos-maquinaria-consumo).
-- [**arbol-arterial**](https://github.com/jbeleno/arbol-arterial) — source of the anatomy atlas: 148 arteries, 119 veins, 109 nerve branches, cross-linked by foramen.
 - [**front_rosaline**](https://github.com/jbeleno/front_rosaline) — the bakery's storefront and admin panel, with Playwright E2E.
 - [**mood-detector**](https://github.com/jbeleno/mood-detector) · [**vehicle-telemetry-simulator**](https://github.com/jbeleno/vehicle-telemetry-simulator) · [**biblioteca-rest-api**](https://github.com/jbeleno/biblioteca-rest-api)
 - Every image here is drawn by [plain Python](scripts/build.py), with no dependencies.

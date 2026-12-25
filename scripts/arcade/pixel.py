@@ -46,6 +46,7 @@ Z XXXXX ....X ...X. ..X.. .X... X.... XXXXX
 / ....X ....X ...X. ..X.. .X... X.... X....
 % XX..X XX..X ...X. ..X.. .X... X..XX X..XX
 ~ ..... ..... .X..X X.XX. ..... ..... .....
+# .X.X. .X.X. XXXXX .X.X. XXXXX .X.X. .X.X.
 * ..X.. ..X.. XXXXX .XXX. .XXX. XX.XX X...X
 """
 GLYPHS = {ln[0]: ln.split()[1:] for ln in _FONT.strip().splitlines()}

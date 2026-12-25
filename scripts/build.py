@@ -1,12 +1,12 @@
 """Draws every image of the profile README. Standard library only.
 
     python scripts/build.py          # assets/*.svg
-    python scripts/build.py city     # dist/city.svg, from the live contribution calendar
+    python scripts/build.py live     # dist/*.svg, from GitHub, Google Play and the App Store
 """
 import sys
 from pathlib import Path
 
-from arcade import cards, city, hero
+from arcade import cards, city, hero, missions
 from arcade import sprites as s
 from arcade.theme import BLUE, GREEN, ORANGE, PURPLE, RED, YELLOW
 
@@ -14,16 +14,6 @@ ROOT = Path(__file__).resolve().parent.parent
 USER = "jbeleno"
 
 PROJECTS = {
-    "symmetry": cards.project(
-        "~/now/symmetry", "SYMMETRY", s.DUMBBELL, BLUE,
-        ["Product Engineer on a fitness app.", "Django backend, Flutter app,", "monetization and analytics."],
-        [("1M+", "downloads"), ("4.8*", "rating"), ("200K+", "reviews")],
-        "Django · Flutter · RevenueCat · PostHog", 1.4, True),
-    "skillion": cards.project(
-        "~/now/skillion", "SKILLION", s.TROPHY, YELLOW,
-        ["Founding Engineer. An app that turns", "your habits into a game, and keeps", "working with no connection."],
-        [("2", "app stores"), ("OFFLINE", "first"), ("MRR", "paying users")],
-        "Flutter · Drift · Riverpod · Supabase", 1.6, True, 3),
     "parqueadero": cards.project(
         "~/backend/parqueadero", "PARKING", s.CAR, RED,
         ["Multi-tenant parking platform:", "live spots, plate recognition,", "e-invoicing and geo search."],
@@ -71,10 +61,11 @@ STACK = {
                                    ("astro", "Astro"), ("threedotjs", "Three.js"), ("vercel", "Vercel")]),
 }
 
-HEADINGS = {"missions": ("ACTIVE MISSIONS", BLUE), "levels": ("SELECT LEVEL", GREEN),
+HEADINGS = {"missions": ("ACTIVE MISSIONS", BLUE), "scores": ("HIGH SCORES", ORANGE),
+            "levels": ("SELECT LEVEL", GREEN),
             "demos": ("PLAYABLE DEMOS", PURPLE), "stack": ("INVENTORY", YELLOW), "city": ("COMMIT CITY", RED)}
 
-DEMOS = {"arterial": ("ARTERIAL", "anatomy atlas", RED), "nexus": ("NEXUS", "Three.js nightclub", YELLOW),
+DEMOS = {"nexus": ("NEXUS", "Three.js nightclub", YELLOW),
          "burdo": ("BURDO", "restaurant · GSAP", ORANGE), "socios": ("SOCIOS", "coffee shop · Astro", BLUE)}
 
 
@@ -85,7 +76,9 @@ def write(path, content):
 
 
 def main():
-    if "city" in sys.argv[1:]:
+    if "live" in sys.argv[1:]:
+        for name, content in missions.build().items():
+            write(ROOT / "dist" / f"{name}.svg", content)
         write(ROOT / "dist" / "city.svg", city.build(*city.fetch(USER)))
         return
     out = ROOT / "assets"

@@ -41,7 +41,7 @@ def project(path, title, frames, color, lines, metrics, stack, seconds=1.2, live
         body += [words(value, 2, YELLOW, cx, 151, "middle"), text(cx, 179, label, 10, DIM, "middle")]
     body += [f'<path d="M14 188H{W - 14}" stroke="{BORDER}" stroke-dasharray="3 5"/>',
              text(W / 2, 204, stack, 10.5, DIM, "middle")]
-    label = f"{title.title()}: {' '.join(lines)}. " + ", ".join(f"{v} {n}" for v, n in metrics) + f". {stack}"
+    label = f"{title.title()}: {' '.join(lines)} " + ", ".join(f"{v} {n}" for v, n in metrics).replace("*", "★") + f". {stack}"
     return svg(W, h, label, "".join(body), COMET_CSS + BLINK + art_css)
 
 
@@ -65,6 +65,22 @@ def stack(path, title, color, items, delay=0.0):
                 f'stroke="{color}" stroke-width="2" style="animation:pick 4.8s -{delay}s infinite"/>')
     label = f"{title.title()}: " + ", ".join(n for _, n in items)
     return svg(W, h, label, "".join(body), f"@keyframes pick{{{stops}}}")
+
+
+def scoreboard(path, color, rows, delay=0.0):
+    """An arcade ranking: position, pixel figure and what it means."""
+    h, step = 48 + 27 * len(rows), 27
+    body = [window(W, h, path, 28), comet(W, h, color, delay)]
+    stops = "".join(f"{i * 100 / len(rows):.2f}%,{(i + 1) * 100 / len(rows) - .01:.2f}%{{transform:translateY({i * step}px)}}"
+                    for i in range(len(rows)))
+    body.append(f'<rect x="10" y="36" width="{W - 20}" height="{step}" rx="5" fill="{color}" fill-opacity=".14" '
+                f'style="animation:row {len(rows) * 1.2:g}s -{delay}s infinite"/>')
+    for i, ((value, label), place) in enumerate(zip(rows, ["1ST", "2ND", "3RD", "4TH", "5TH"], strict=False)):
+        y = 42 + i * step
+        body += [words(place, 2, DIM, 20, y), words(value, 2, color, 72, y),
+                 text(134, y + 11.5, label, 12, FG)]
+    label = "High scores: " + "; ".join(f"{v} {n}" for v, n in rows)
+    return svg(W, h, label, "".join(body), COMET_CSS + f"@keyframes row{{{stops}}}")
 
 
 def heading(title, color):
