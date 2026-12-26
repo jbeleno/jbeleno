@@ -14,6 +14,11 @@ ROOT = Path(__file__).resolve().parent.parent
 USER = "jbeleno"
 
 PROJECTS = {
+    "navaja": cards.project(
+        "~/mac/navaja", "NAVAJA", s.NOTCH, YELLOW,
+        ["Your Mac's notch, made useful:", "music, files, screenshots with", "OCR and an encrypted vault."],
+        [("8", "notch tabs"), ("12.8K", "lines of Swift"), ("0", "dependencies")],
+        "Swift 6 · SwiftUI · AppKit · CryptoKit", 2.4, delay=5.5),
     "parqueadero": cards.project(
         "~/backend/parqueadero", "PARKING", s.CAR, RED,
         ["Multi-tenant parking platform:", "live spots, plate recognition,", "e-invoicing and geo search."],
@@ -44,6 +49,11 @@ PROJECTS = {
         ["A chatbot over your documents", "that runs on your machine and", "quotes the line it used."],
         [("100%", "local by default"), ("11", "model sources"), ("357", "tests")],
         "FastAPI · Ollama · ONNX · SQLAlchemy", 1.4, delay=0),
+    "telemetry": cards.project(
+        "~/backend/telemetry", "TELEMETRY", s.PIN, BLUE,
+        ["Simulates a fleet as its GPS", "trackers would report it, with", "real physics and faults."],
+        [("10K", "vehicles"), ("20K", "packets a second"), ("8", "ms p95 delay")],
+        "FastAPI · WebSocket · Pydantic · Docker", 1.6, delay=2.5),
 }
 
 STACK = {

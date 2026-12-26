@@ -23,12 +23,14 @@
 <p align="center"><img src="assets/title-levels.svg" alt="Select level" /></p>
 
 <p align="center">
+  <a href="https://github.com/jbeleno/navaja"><img src="assets/card-navaja.svg" width="410" alt="Navaja — your Mac's notch, made useful: music, files, clipboard history, screenshots with OCR and an encrypted vault. Free to download. Swift 6, SwiftUI, AppKit, no dependencies." /></a>
   <a href="https://github.com/jbeleno/parqueadero-backend"><img src="assets/card-parqueadero.svg" width="410" alt="Parking — multi-tenant parking platform: ~160 endpoints, 139 tests, live availability, plate OCR, e-invoicing. Java 21, Spring Boot 3, PostGIS." /></a>
   <a href="https://github.com/jbeleno/residence-back"><img src="assets/card-residence.svg" width="410" alt="Residence — SaaS for residential condos: 130+ endpoints, 908 tests, row-level security per condo and a RAG chatbot. FastAPI, SQLAlchemy 2 async, pgvector, Gemini." /></a>
   <a href="https://github.com/jbeleno/Back_rosaline"><img src="assets/card-rosaline.svg" width="410" alt="Rosaline — store built for a bakery: guest checkout, delivery slots, daily board, audit log. 330 API tests and 38 browser flows. FastAPI, Alembic, React 19, TypeScript." /></a>
   <a href="https://github.com/jbeleno/commit-type-classifier"><img src="assets/card-commits.svg" width="410" alt="Commit AI — says what kind of commit it is from the message and the diff: 65% on repositories it never saw, 94% when its Git hook writes the type. NumPy, Streamlit, Ollama." /></a>
   <a href="https://github.com/jbeleno/c1-lettuce-classifier"><img src="assets/card-lettuce.svg" width="410" alt="Lettuce AI — reads a hydroponic tray pod by pod and says which lettuces are ready: 92% on machines it never saw. PyTorch, ONNX, FastAPI, React." /></a>
   <a href="https://github.com/jbeleno/local-rag-chatbot"><img src="assets/card-rag.svg" width="410" alt="Local RAG — a chatbot over your documents that runs on your machine and quotes the line it used; you can plug in your own model or API key. FastAPI, Ollama, ONNX, SQLAlchemy." /></a>
+  <a href="https://github.com/jbeleno/vehicle-telemetry-simulator"><img src="assets/card-telemetry.svg" width="410" alt="Telemetry — simulates a vehicle fleet as its GPS trackers would report it, with real physics and injected faults: 10,000 vehicles, 20,000 packets a second, 8 ms p95 delay. FastAPI, WebSocket, Pydantic, Docker." /></a>
 </p>
 
 <p align="center"><img src="assets/title-demos.svg" alt="Playable demos" /></p>
@@ -63,7 +65,8 @@
 - [**streaming-churn-prediction-model**](https://github.com/jbeleno/streaming-churn-prediction-model) — whom to call before they cancel: a readable scorecard, **0.94 AUC-ROC** on 125k simulated customers.
 - [**Modelo-de-Maquinaria**](https://github.com/jbeleno/Modelo-de-Maquinaria) — fuel-consumption regression for farm machinery, **R² 0.90** on 32k samples, with my own [dataset on Kaggle](https://www.kaggle.com/datasets/jessbeleo/datos-maquinaria-consumo).
 - [**front_rosaline**](https://github.com/jbeleno/front_rosaline) — the bakery's storefront and admin panel, with Playwright and axe tests.
-- [**mood-detector**](https://github.com/jbeleno/mood-detector) · [**vehicle-telemetry-simulator**](https://github.com/jbeleno/vehicle-telemetry-simulator) · [**biblioteca-rest-api**](https://github.com/jbeleno/biblioteca-rest-api)
+- [**mood-detector**](https://github.com/jbeleno/mood-detector) — reads the expression of a face in the browser and says when it is not sure; the image never leaves your device.
+- [**biblioteca-rest-api**](https://github.com/jbeleno/biblioteca-rest-api) — library API with loans, renewals, a hold queue and fines. FastAPI and PostgreSQL.
 - Every image here is drawn by [plain Python](scripts/build.py), with no dependencies.
 
 </details>

@@ -18,6 +18,14 @@ XXXXXXXXXXX .XXXXXXXXX. ..X.....X.. .X.......X.""")
 SHIP = _art(".....X..... ....XXX.... ....XXX.... .XXXXXXXXX. XXXXXXXXXXX XXXXXXXXXXX")
 BOOM = _art("X...X...X .X..X..X. ..X...X.. XX.....XX ..X...X.. .X..X..X. X...X...X")
 
+NOTCH = [_art(f"""
+.............. .dddddddddddd. {top} .dBBBBBBBBBBd. .dbBBBBBBBBbd. .dbbBBBBBBbbd.
+.dbbbBBBBbbbd. .dbbbbbbbbbbd. .dbbbbbbbbbbd. .dddddddddddd. wwwwwwwwwwwwww .dddddddddddd.
+.............. ..............""") for top in [".dBBBkkkkBBBd."]] + [_art(f"""
+.............. .dddddddddddd. .dkkkkkkkkkkd. .dkppkk{a}kkkkd. .dkppkk{b}k{a}kkd. .dkppkk{c}k{b}kkd.
+.dkkkkkkkkkkd. .dbkkkkkkkkbd. .dbbbbbbbbbbd. .dddddddddddd. wwwwwwwwwwwwww .dddddddddddd.
+.............. ..............""") for a, b, c in [("k", "g", "g"), ("g", "g", "g"), ("k", "k", "g")]]
+
 CAR = [_art(f"""
 .............. .............. .............. ....rrrrrr.... ...rbbrbbbr...
 ..rrbbrbbbrr.. .rrrrrrrrrrrr. yrrrrrrrrrrrrw rrrrrrrrrrrrrr .kkkrrrrrkkkr.
@@ -29,6 +37,11 @@ TOWER = [_art(f"""
 ..bbbbbbbbb... ..b{c}b{a}b{a}... ..b{c}b{a}b{a}... ..bbbbbbbbb... ..b{a}b{a}b{c}...
 ..b{a}b{a}b{c}... ..bbbbbbbbb... ..bbbnnnbbb.gg ggggnnnggggggg""") for a, c in [("yy", "kk"), ("kk", "yy")]]
 TOWER = [[(r + "." * 14)[:14] for r in f] for f in TOWER]
+
+PIN = [_art(f"""
+.............. .....bbbb..... ....bbbbbb.... ...bbbwwbbb... ...bbwwwwbb... ...bbwwwwbb...
+...bbbwwbbb... ....bbbbbb.... .....bbbb..... ..{c}...bb...{c}.. .{c}..{b}.bb.{b}..{c}. .{c}...{a}{a}{a}{a}...{c}.
+..{c}{c}......{c}{c}.. ....{c}{c}{c}{c}{c}{c}....""") for a, b, c in [("g", "k", "k"), ("d", "g", "k"), ("k", "d", "g"), ("k", "k", "d")]]
 
 CUPCAKE = [_art(f"""
 ......rr...... .....rrr...... ......pp...... ....pppppp.... ...p{a}ppp{b}pp...
