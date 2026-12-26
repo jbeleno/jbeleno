@@ -22,28 +22,28 @@ PROJECTS = {
     "residence": cards.project(
         "~/backend/residence", "RESIDENCE", s.TOWER, BLUE,
         ["SaaS for residential condos:", "billing, visitors, bookings and", "a RAG chatbot over the domain."],
-        [("14+", "modules"), ("189", "tests"), ("RAG", "chatbot")],
+        [("130+", "endpoints"), ("908", "tests"), ("RLS", "per condo")],
         "FastAPI · SQLAlchemy 2 · pgvector · Gemini", 1.8, delay=2),
     "rosaline": cards.project(
         "~/backend/rosaline", "ROSALINE", s.CUPCAKE, PURPLE,
-        ["E-commerce for a real bakery:", "catalog, cart, checkout, admin", "panel and audit log."],
-        [("JWT", "roles"), ("E2E", "playwright"), ("VPS", "self-deployed")],
-        "FastAPI · Alembic · React 19 · nginx", .9, delay=3),
+        ["Store built for a bakery: guest", "checkout, delivery slots, daily", "board and audit log."],
+        [("330", "API tests"), ("38", "browser flows"), ("JWT", "roles")],
+        "FastAPI · Alembic · React 19 · TypeScript", .9, delay=3),
     "commits": cards.project(
         "~/ai/commit-classifier", "COMMIT AI", s.BRANCH, GREEN,
-        ["Classifies and writes commit", "messages from diffs. Local LLM", "+ RAG beats the baseline."],
-        [("74%", "vs 71% baseline"), ("5", "local LLMs"), ("6", "agent tools")],
-        "PyTorch · CodeBERT · Ollama · Streamlit", 1.2, delay=4),
+        ["Says what kind of commit it is", "from the message and the diff.", "CLI, Git hook and demo."],
+        [("65%", "on unseen repos"), ("94%", "when it writes"), ("236", "tests")],
+        "NumPy · Git hooks · Streamlit · Ollama", 1.2, delay=4),
     "lettuce": cards.project(
         "~/ai/lettuce-classifier", "LETTUCE AI", s.LETTUCE, GREEN,
-        ["Reads the growth stage of", "hydroponic lettuce from a photo.", "API and dashboard included."],
-        [("93.9%", "accuracy"), ("5", "models compared"), ("SWIN", "best model")],
-        "PyTorch · TensorFlow · FastAPI · React", 3, delay=5),
+        ["Reads a hydroponic tray pod by", "pod and says which lettuces", "are ready to pick."],
+        [("92%", "unseen machines"), ("5", "pod stages"), ("4MB", "network")],
+        "PyTorch · ONNX · FastAPI · React", 3, delay=5),
     "rag": cards.project(
         "~/ai/local-rag-chatbot", "LOCAL RAG", s.ROBOT, ORANGE,
-        ["A chatbot over your documents", "that runs on your machine:", "reranking, memory, hybrid search."],
-        [("100%", "local"), ("5", "chunking modes"), ("0", "API tokens")],
-        "FastAPI · LangChain · Ollama · ChromaDB", 1.4, delay=0),
+        ["A chatbot over your documents", "that runs on your machine and", "quotes the line it used."],
+        [("100%", "local by default"), ("11", "model sources"), ("357", "tests")],
+        "FastAPI · Ollama · ONNX · SQLAlchemy", 1.4, delay=0),
 }
 
 STACK = {
@@ -65,8 +65,8 @@ HEADINGS = {"missions": ("ACTIVE MISSIONS", BLUE), "scores": ("HIGH SCORES", ORA
             "levels": ("SELECT LEVEL", GREEN),
             "demos": ("PLAYABLE DEMOS", PURPLE), "stack": ("INVENTORY", YELLOW), "city": ("COMMIT CITY", RED)}
 
-DEMOS = {"nexus": ("NEXUS", "Three.js nightclub", YELLOW),
-         "burdo": ("BURDO", "restaurant · GSAP", ORANGE), "socios": ("SOCIOS", "coffee shop · Astro", BLUE)}
+DEMOS = {"nexus": ("NEXUS", "nightclub · React", YELLOW),
+         "burdo": ("BURDO", "restaurant · React", ORANGE), "socios": ("SOCIOS", "coffee shop · Astro", BLUE)}
 
 
 def write(path, content):

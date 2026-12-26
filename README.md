@@ -24,18 +24,18 @@
 
 <p align="center">
   <a href="https://github.com/jbeleno/parqueadero-backend"><img src="assets/card-parqueadero.svg" width="410" alt="Parking — multi-tenant parking platform: ~160 endpoints, 139 tests, live availability, plate OCR, e-invoicing. Java 21, Spring Boot 3, PostGIS." /></a>
-  <a href="https://github.com/jbeleno/residence-back"><img src="assets/card-residence.svg" width="410" alt="Residence — SaaS for residential condos: 14+ modules, 189 tests and a RAG chatbot. FastAPI, SQLAlchemy 2 async, pgvector, Gemini." /></a>
-  <a href="https://github.com/jbeleno/Back_rosaline"><img src="assets/card-rosaline.svg" width="410" alt="Rosaline — e-commerce for a real bakery: catalog, cart, checkout, admin panel, audit log. FastAPI, Alembic, React 19, nginx." /></a>
-  <a href="https://github.com/jbeleno/commit-type-classifier"><img src="assets/card-commits.svg" width="410" alt="Commit AI — classifies and writes commit messages from diffs; a local LLM with RAG reaches 74% against a 71% baseline. PyTorch, CodeBERT, Ollama." /></a>
-  <a href="https://github.com/jbeleno/c1-lettuce-classifier"><img src="assets/card-lettuce.svg" width="410" alt="Lettuce AI — growth-stage classifier for hydroponic lettuce, 93.9% accuracy across 5 compared models. PyTorch, TensorFlow, FastAPI, React." /></a>
-  <a href="https://github.com/jbeleno/local-rag-chatbot"><img src="assets/card-rag.svg" width="410" alt="Local RAG — a chatbot over your documents that runs entirely on your machine. FastAPI, LangChain, Ollama, ChromaDB." /></a>
+  <a href="https://github.com/jbeleno/residence-back"><img src="assets/card-residence.svg" width="410" alt="Residence — SaaS for residential condos: 130+ endpoints, 908 tests, row-level security per condo and a RAG chatbot. FastAPI, SQLAlchemy 2 async, pgvector, Gemini." /></a>
+  <a href="https://github.com/jbeleno/Back_rosaline"><img src="assets/card-rosaline.svg" width="410" alt="Rosaline — store built for a bakery: guest checkout, delivery slots, daily board, audit log. 330 API tests and 38 browser flows. FastAPI, Alembic, React 19, TypeScript." /></a>
+  <a href="https://github.com/jbeleno/commit-type-classifier"><img src="assets/card-commits.svg" width="410" alt="Commit AI — says what kind of commit it is from the message and the diff: 65% on repositories it never saw, 94% when its Git hook writes the type. NumPy, Streamlit, Ollama." /></a>
+  <a href="https://github.com/jbeleno/c1-lettuce-classifier"><img src="assets/card-lettuce.svg" width="410" alt="Lettuce AI — reads a hydroponic tray pod by pod and says which lettuces are ready: 92% on machines it never saw. PyTorch, ONNX, FastAPI, React." /></a>
+  <a href="https://github.com/jbeleno/local-rag-chatbot"><img src="assets/card-rag.svg" width="410" alt="Local RAG — a chatbot over your documents that runs on your machine and quotes the line it used; you can plug in your own model or API key. FastAPI, Ollama, ONNX, SQLAlchemy." /></a>
 </p>
 
 <p align="center"><img src="assets/title-demos.svg" alt="Playable demos" /></p>
 
 <p align="center">
-  <a href="https://nexus-premium-nightclub.vercel.app"><img src="assets/demo-nexus.svg" width="200" alt="Nexus — nightclub site with Three.js shaders" /></a>
-  <a href="https://modern-restaurant-xi.vercel.app/"><img src="assets/demo-burdo.svg" width="200" alt="Burdo — restaurant site with GSAP" /></a>
+  <a href="https://nexus-premium-nightclub.vercel.app"><img src="assets/demo-nexus.svg" width="200" alt="Nexus — nightclub site built with React" /></a>
+  <a href="https://modern-restaurant-xi.vercel.app/"><img src="assets/demo-burdo.svg" width="200" alt="Burdo — restaurant site built with React" /></a>
   <a href="https://socios-cafe.vercel.app"><img src="assets/demo-socios.svg" width="200" alt="Socios — coffee shop site built with Astro" /></a>
 </p>
 
@@ -60,9 +60,9 @@
 <summary><b>Bonus levels</b></summary>
 <br/>
 
-- [**streaming-churn-prediction-model**](https://github.com/jbeleno/streaming-churn-prediction-model) — Kaggle churn model on 125k users, **0.93 AUC-ROC**.
+- [**streaming-churn-prediction-model**](https://github.com/jbeleno/streaming-churn-prediction-model) — whom to call before they cancel: a readable scorecard, **0.94 AUC-ROC** on 125k simulated customers.
 - [**Modelo-de-Maquinaria**](https://github.com/jbeleno/Modelo-de-Maquinaria) — fuel-consumption regression for farm machinery, **R² 0.90** on 32k samples, with my own [dataset on Kaggle](https://www.kaggle.com/datasets/jessbeleo/datos-maquinaria-consumo).
-- [**front_rosaline**](https://github.com/jbeleno/front_rosaline) — the bakery's storefront and admin panel, with Playwright E2E.
+- [**front_rosaline**](https://github.com/jbeleno/front_rosaline) — the bakery's storefront and admin panel, with Playwright and axe tests.
 - [**mood-detector**](https://github.com/jbeleno/mood-detector) · [**vehicle-telemetry-simulator**](https://github.com/jbeleno/vehicle-telemetry-simulator) · [**biblioteca-rest-api**](https://github.com/jbeleno/biblioteca-rest-api)
 - Every image here is drawn by [plain Python](scripts/build.py), with no dependencies.
 
