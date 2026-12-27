@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/jbeleno/navaja"><img src="assets/card-navaja.svg" width="410" alt="Navaja — your Mac's notch, made useful: music, files, clipboard history, screenshots with OCR and an encrypted vault. Free to download. Swift 6, SwiftUI, AppKit, no dependencies." /></a>
-  <a href="https://github.com/jbeleno/parqueadero-backend"><img src="assets/card-parqueadero.svg" width="410" alt="Parking — multi-tenant parking platform: ~160 endpoints, 139 tests, live availability, plate OCR, e-invoicing. Java 21, Spring Boot 3, PostGIS." /></a>
+  <a href="https://github.com/jbeleno/parqueadero-backend"><img src="assets/card-parqueadero.svg" width="410" alt="Parking — multi-tenant parking platform: 260 endpoints, 311 tests, live availability, plate OCR, billing, bookings and reports. Java 21, Spring Boot 4, PostGIS." /></a>
   <a href="https://github.com/jbeleno/residence-back"><img src="assets/card-residence.svg" width="410" alt="Residence — SaaS for residential condos: 130+ endpoints, 908 tests, row-level security per condo and a RAG chatbot. FastAPI, SQLAlchemy 2 async, pgvector, Gemini." /></a>
   <a href="https://github.com/jbeleno/Back_rosaline"><img src="assets/card-rosaline.svg" width="410" alt="Rosaline — store built for a bakery: guest checkout, delivery slots, daily board, audit log. 330 API tests and 38 browser flows. FastAPI, Alembic, React 19, TypeScript." /></a>
   <a href="https://github.com/jbeleno/commit-type-classifier"><img src="assets/card-commits.svg" width="410" alt="Commit AI — says what kind of commit it is from the message and the diff: 65% on repositories it never saw, 94% when its Git hook writes the type. NumPy, Streamlit, Ollama." /></a>

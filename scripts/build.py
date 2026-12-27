@@ -21,9 +21,9 @@ PROJECTS = {
         "Swift 6 · SwiftUI · AppKit · CryptoKit", 2.4, delay=5.5),
     "parqueadero": cards.project(
         "~/backend/parqueadero", "PARKING", s.CAR, RED,
-        ["Multi-tenant parking platform:", "live spots, plate recognition,", "e-invoicing and geo search."],
-        [("160", "endpoints"), ("139", "tests"), ("YOLO", "plate OCR")],
-        "Java 21 · Spring Boot 3 · PostGIS · STOMP", .5, delay=1),
+        ["Multi-tenant parking platform:", "live spots, plate recognition,", "billing, bookings and reports."],
+        [("260", "endpoints"), ("311", "tests"), ("YOLO", "plate OCR")],
+        "Java 21 · Spring Boot 4 · PostGIS · STOMP", .5, delay=1),
     "residence": cards.project(
         "~/backend/residence", "RESIDENCE", s.TOWER, BLUE,
         ["SaaS for residential condos:", "billing, visitors, bookings and", "a RAG chatbot over the domain."],
